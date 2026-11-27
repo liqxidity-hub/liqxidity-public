@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-19T19:00:02+00:00",
+  "generated": "2026-11-27T08:00:01+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -8,6 +8,18 @@
     "ZAR": 18400
   },
   "businesses": [
+    {
+      "name": "3D Print Designs",
+      "status": "live",
+      "stage": "Validation",
+      "revenue": null
+    },
+    {
+      "name": "Bug Bounty",
+      "status": "building",
+      "stage": "Concept development",
+      "revenue": null
+    },
     {
       "name": "JobSea Technologies",
       "status": "live",
