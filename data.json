@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T09:00:01+00:00",
+  "generated": "2026-11-30T14:00:02+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -12,6 +12,12 @@
       "name": "3D Print Designs",
       "status": "live",
       "stage": "Validation",
+      "revenue": null
+    },
+    {
+      "name": "Apify Actors",
+      "status": "unregistered",
+      "stage": "Discovery",
       "revenue": null
     },
     {
