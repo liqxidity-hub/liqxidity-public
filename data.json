@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T21:00:04+00:00",
+  "generated": "2026-12-21T22:00:03+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -66,6 +66,12 @@
     },
     {
       "name": "Wi Leads Pricing",
+      "status": "unregistered",
+      "stage": "Discovery",
+      "revenue": null
+    },
+    {
+      "name": "Wm F21",
       "status": "unregistered",
       "stage": "Discovery",
       "revenue": null
