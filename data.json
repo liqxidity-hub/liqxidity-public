@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T13:00:08+00:00",
+  "generated": "2026-12-23T20:00:06+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -28,6 +28,12 @@
     },
     {
       "name": "Clipper Cr Idle Fix",
+      "status": "unregistered",
+      "stage": "Discovery",
+      "revenue": null
+    },
+    {
+      "name": "Clipper Judge Model",
       "status": "unregistered",
       "stage": "Discovery",
       "revenue": null
