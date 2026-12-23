@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T18:00:08+00:00",
+  "generated": "2026-12-23T13:00:08+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -72,6 +72,12 @@
     },
     {
       "name": "Wi Leads Pricing",
+      "status": "unregistered",
+      "stage": "Discovery",
+      "revenue": null
+    },
+    {
+      "name": "Wm Cpc",
       "status": "unregistered",
       "stage": "Discovery",
       "revenue": null
