@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T11:00:03+00:00",
+  "generated": "2026-12-28T13:00:03+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -16,6 +16,12 @@
     },
     {
       "name": "Apify Actors",
+      "status": "unregistered",
+      "stage": "Discovery",
+      "revenue": null
+    },
+    {
+      "name": "Bb F21",
       "status": "unregistered",
       "stage": "Discovery",
       "revenue": null
