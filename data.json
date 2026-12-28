@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T22:00:04+00:00",
+  "generated": "2026-12-28T11:00:03+00:00",
   "revenue_total": {
     "ZAR": 98295
   },
@@ -74,6 +74,12 @@
       "name": "Liqxidity Shorts",
       "status": "live",
       "stage": "Validation",
+      "revenue": null
+    },
+    {
+      "name": "Rbx F35",
+      "status": "unregistered",
+      "stage": "Discovery",
       "revenue": null
     },
     {
